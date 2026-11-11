@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <div class="kiss-character" id="kissCharacter">
+        <img src="image_9.png" alt="Flying Kiss" class="kiss-img">
+        <div class="kiss-hearts">
+            <span class="kiss-heart">💖</span>
+            <span class="kiss-heart">✨</span>
+            <span class="kiss-heart">💋</span>
+            <span class="kiss-heart">💖</span>
+            <span class="kiss-heart">✨</span>
+            <span class="kiss-heart">💋</span>
+        </div>
+    </div>
+
+    <h1>Happy Birthday Srijith!</h1>
+    <p>Our little digital polaroid memory album</p>
+
+    <div class="container">
+        <div class="polaroid-wrapper">
+            <div class="polaroid">
+                <div class="front">
+                    <img src="photo1.jpeg" alt="Memory 1">
+                    <p class="caption">Our first selfie together 🤍</p>
+                </div>
+                <div class="back">
+                    <p>I knew from that day you had been my bestest friend.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="polaroid-wrapper">
+            <div class="polaroid">
+                <div class="front">
+                    <img src="photo2.jpeg" alt="Memory 2">
+                    <p class="caption">Our Reunion 🫂</p>
+                </div>
+                <div class="back">
+                    <p>The day we knew we are important to each other.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="polaroid-wrapper">
+            <div class="polaroid">
+                <div class="front">
+                    <img src="photo3.jpeg" alt="Memory 3">
+                    <p class="caption">Our love selfie ❤️</p>
+                </div>
+                <div class="back">
+                    <p>The day we promised ourselves forever.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="spotify-section">
+        <h2 class="spotify-heading">Our Soundtrack 🎵</h2>
+        <iframe
+            class="spotify-embed"
+            src="https://open.spotify.com/embed/playlist/0PkO3PbXBnVWRgftKLwKhv?utm_source=generator&theme=0"
+            frameBorder="0"
+            allowfullscreen
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <div class="quiz-section">
+        <h2 class="quiz-heading">How Well Does Srijith Know Us? 🎮</h2>
+        <div class="vertical-pathway" id="verticalPathway" style="display:none;">
+            <svg class="vertical-path-svg" viewBox="0 0 300 560" preserveAspectRatio="xMidYMid meet">
+                <path d="M 80,30 C 220,30 230,120 230,145 C 230,175 80,195 80,250 C 80,305 230,320 230,375 C 230,430 80,445 80,530"
+                      fill="none"
+                      stroke="rgba(255,192,203,0.2)"
+                      stroke-width="3"
+                      stroke-dasharray="8,6"
+                      stroke-linecap="round"/>
+            </svg>
+            <div class="v-milestone locked" id="stone-0" style="left:26%;top:3%;">
+                <span class="m-num">1</span>
+            </div>
+            <div class="v-milestone locked" id="stone-1" style="left:76%;top:24%;">
+                <span class="m-num">2</span>
+            </div>
+            <div class="v-milestone locked" id="stone-2" style="left:26%;top:45%;">
+                <span class="m-num">3</span>
+            </div>
+            <div class="v-milestone locked" id="stone-3" style="left:76%;top:66%;">
+                <span class="m-num">4</span>
+            </div>
+            <div class="v-milestone locked" id="stone-4" style="left:26%;top:93%;">
+                <span class="m-num">5</span>
+            </div>
+            <div class="bear-token" id="bearToken">
+                <img src="WhatsApp_Image_2026-07-18_at_2.57.27_AM-removebg-preview.png" alt="Bear Token">
+            </div>
+        </div>
+        <div class="quiz-box" id="quizBox">
+            <button class="quiz-start-btn" id="startGameBtn">Start Game 🎮</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
